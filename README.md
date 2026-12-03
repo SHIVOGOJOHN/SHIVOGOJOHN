@@ -4,7 +4,7 @@
 
 ---
 
-- 🔭 I'm currently working on **NLP + LLMs**
+- 🔭 I'm currently working on **Data Engineering & AI Engineering**
 
 - 👯 I'm looking to collaborate on **Machine Learning and AI Projects.**
 
